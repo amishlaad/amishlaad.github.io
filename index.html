@@ -688,7 +688,7 @@ const drop=()=>{                             // the popup falls away, then the p
 };
 function ask(){
  hold(true);
- jar.className='';jar.innerHTML=`${crumb}<h3>This site uses cookies. Well, it wants to.</h3><p>I’m learning marketing, and everyone in the industry says data is king. So I made a cookie banner. It collects nothing. I just wanted to feel included.</p><div class="btns"><button type="button" class="btn red">Accept anyway</button><button type="button" class="btn">Reject, politely</button><button type="button" class="btn">Manage cookies</button></div>`;
+ jar.className='';jar.innerHTML=`${crumb}<h3>This site uses cookies. Well, it wants to.</h3><p>I’m learning marketing, and everyone in the industry says data is king. So I made a cookie banner. It collects nothing. I just wanted to feel included. I do count visitors. I’m needy.</p><div class="btns"><button type="button" class="btn red">Accept anyway</button><button type="button" class="btn">Reject, politely</button><button type="button" class="btn">Manage cookies</button></div>`;
  jar.hidden=false;
  if(!calm.matches)jar.animate([{transform:'translateY(60px) scale(.94)',opacity:0},{transform:'none',opacity:1}],{duration:260,easing:'cubic-bezier(.2,1.2,.4,1)'});
  const [yes,no,manage]=jar.querySelectorAll('button');
@@ -960,4 +960,5 @@ const ro2=new ResizeObserver(layoutOut);ro2.observe(out);
 let sv=0;const again=()=>{clearTimeout(sv);sv=setTimeout(()=>{layout();layoutOut();survey()},120)};
 document.fonts.load('900 100px Archivo','THISANDMLHOUERKPYGWFC').then(()=>document.fonts.ready).finally(()=>{layout();layoutOut();survey();if(location.hash==='#resume'){reveal(false);seg=2;scrollTo(0,K.a4+1)}new ResizeObserver(again).observe(lens)});face.complete||face.addEventListener('load',again);
 }</script>
+<script data-goatcounter="https://shubu.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body></html>
