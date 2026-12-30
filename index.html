@@ -587,7 +587,7 @@ function shutter(){
  if(calm.matches){cur=NOW;show(NOW,false);return}
  const run=[0,1,2,3,4,5,NOW];let i=0;
  const step=()=>{cur=run[i];show(cur);if(i<NOW)toss(i);if(++i===run.length)land();else timer=setTimeout(step,i===1?HOLD:STEP)};
- btns.forEach((b,i)=>b.classList.toggle('in',i===HOME));hold(true);timer=setTimeout(step,2000);              // two quiet seconds to read the table first
+ btns.forEach((b,i)=>b.classList.toggle('in',i===HOME));hold(true);timer=setTimeout(step,1500);              // a quiet second and a half to read the table first
 }
 
 /* Opening a paper: it lifts off the pile and straightens up */
